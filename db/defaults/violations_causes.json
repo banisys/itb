@@ -1,0 +1,34 @@
+[
+  {
+    "name": "قیمت غیر واقعی",
+    "value": "fake"
+  },
+  {
+    "name": "کالای کارکرده",
+    "value": "stoke"
+  },
+  {
+    "name": "برند متفاوت",
+    "value": "different"
+  },
+  {
+    "name": "عدم تطابق اطلاعات گارانتی",
+    "value": "guaranty"
+  },
+  {
+    "name": "عدم موجودی",
+    "value": "notexists"
+  },
+  {
+    "name": "عدم تطابق با قیمت سایت",
+    "value": "notupdate"
+  },
+  {
+    "name": "عدم تحویل کالا با قیمت اعلام شده",
+    "value": "notsame"
+  },
+  {
+    "name": "عدم تطابق مشخصات فنی",
+    "value": "conflict_technical_specifications"
+  }
+]

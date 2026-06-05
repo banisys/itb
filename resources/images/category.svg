@@ -1,0 +1,23 @@
+<svg id="icon-category_" data-name="icon-category " xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <rect id="Rectangle_9879" data-name="Rectangle 9879" width="24" height="24" fill="none"/>
+  <g id="Rectangle_9007" data-name="Rectangle 9007" fill="none" stroke="#5b5b5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <rect width="10.633" height="10.633" rx="2" stroke="none"/>
+    <rect x="1" y="1" width="8.633" height="8.633" rx="1" fill="none"/>
+  </g>
+  <g id="Rectangle_9008" data-name="Rectangle 9008" transform="translate(0 12.566)" fill="none" stroke="#5b5b5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <rect width="10.633" height="10.633" rx="2" stroke="none"/>
+    <rect x="1" y="1" width="8.633" height="8.633" rx="1" fill="none"/>
+  </g>
+  <g id="Rectangle_9009" data-name="Rectangle 9009" transform="translate(12.566)" fill="none" stroke="#5b5b5b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <rect width="10.633" height="10.633" rx="2" stroke="none"/>
+    <rect x="1" y="1" width="8.633" height="8.633" rx="1" fill="none"/>
+  </g>
+  <g id="Ellipse_320" data-name="Ellipse 320" transform="translate(12.566 12.566)" fill="none" stroke="#5b5b5b" stroke-width="2">
+    <circle cx="4.35" cy="4.35" r="4.35" stroke="none"/>
+    <circle cx="4.35" cy="4.35" r="3.35" fill="none"/>
+  </g>
+  <g id="Path_6880" data-name="Path 6880" transform="translate(20.12 18.753) rotate(45)" fill="#5b5b5b">
+    <path d="M 3.363705158233643 1.899904251098633 L 1.000004887580872 1.899904251098633 L 1.000004887580872 1.000004291534424 L 3.363705158233643 1.000004291534424 C 3.413499116897583 1.039112567901611 3.520184993743896 1.192238330841064 3.520184993743896 1.449954271316528 C 3.520184993743896 1.707670211791992 3.413499116897583 1.860795974731445 3.363705158233643 1.899904251098633 Z" stroke="none"/>
+    <path d="M 4.76837158203125e-06 4.291534423828125e-06 L 3.390144824981689 4.291534423828125e-06 C 4.01424503326416 4.291534423828125e-06 4.520184993743896 0.6491641998291016 4.520184993743896 1.449954271316528 C 4.520184993743896 2.250744342803955 4.01424503326416 2.899904251098633 3.390144824981689 2.899904251098633 L 4.76837158203125e-06 2.899904251098633 L 4.76837158203125e-06 4.291534423828125e-06 Z" stroke="none" fill="#5b5b5b"/>
+  </g>
+</svg>

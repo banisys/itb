@@ -1,0 +1,23 @@
+<template>
+    <div class="card bg-info detail-row">
+        <div class="card-body">
+            <div class="row">
+
+            </div>
+        </div>
+    </div>
+</template>
+
+<script>
+    export default {
+        props: {
+            'row-data': {
+                type: Object,
+                required: true
+            },
+            'row-index': {
+                type: Number
+            }
+        },
+    }
+</script>

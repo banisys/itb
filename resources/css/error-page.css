@@ -1,0 +1,89 @@
+@font-face {
+    font-family: Hercules;
+    src: url('../fonts/eot/Hercules.eot');
+    src: url('../fonts/woff2/Hercules.woff2') format('woff2'),
+    url('../fonts/woff/Hercules.woff') format('woff'),
+    url('../fonts/ttf/Hercules.ttf') format('truetype'),
+    url('../fonts/eot/Hercules.eot?#iefix') format('embedded-opentype'),
+    url("../fonts/svg/Hercules.svg") format("svg"); /* iOS 4.1- */;
+    font-weight: normal;
+    font-style: normal;
+    font-display: block;
+}
+/* not found page */
+#not-found-img{
+    font-size:16px;
+    font-style:normal;
+}
+.page_404_image svg{
+    height: 700px;
+    transform: scale(2.5);
+}
+#not-found-button {
+    margin-top: -10%;
+    position: relative;
+    display: block;
+    padding: 1rem;
+}
+#not-found-button a{
+    background-color: rgb(135, 80, 5);
+    border-color: rgb(135, 80, 5);
+    color: white;
+    font-size: 1.25rem;
+}
+#not-found-button a:hover {
+    background-color: rgb(217, 162, 89);
+    border-color: rgb(217, 162, 89);
+}
+.page_404_image{
+    width:100%;
+    margin-top: -1rem;
+    overflow: hidden;
+    background-size: auto auto;
+}
+.page_404_text {
+    font-size: 1.5rem;
+}
+/*.four_zero_four_bg{*/
+/*    background-image: url('../images/404.jpg');*/
+/*    background-repeat: no-repeat;*/
+/*    background-position: center;*/
+/*    background-size: cover;*/
+/*    height: 750px;*/
+/*}*/
+.page-404-k {
+    transform: scale(2);
+}
+.contant_box_404{ margin-top:-50px;}
+@media only screen and (max-width: 1024px) {
+    #not-found-img{
+        width: 400px !important;
+        height: 400px !important;
+    }
+    #not-found-button {
+        margin-top: -20%;
+        font-size: 1rem;
+        padding: 2rem;
+    }
+    #not-found-button a {
+        font-size: 0.5rem;
+    }
+    .page_404_image svg{
+        height: max-content;
+    }
+    .page_404_image {
+        width:100%;
+    }
+    .page_404_text {
+        font-size: 0.75rem;
+    }
+    .page_404_image svg{
+        transform: scale(3.5);
+    }
+}
+@media (min-width: 737px) and (max-width: 1024px) {
+    .page_404_text{
+        font-size: 1.2rem;
+    }
+}
+/* not found page */

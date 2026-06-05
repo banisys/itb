@@ -1,0 +1,7 @@
+yek json behet midam value har key raa tebghe mavaarede zir viraayesh kon va daghighan hamin json baa hamin sakhtaro albate baa mavarede viraaye shode behem bede
+javaabi ke to barmigardooni baayad yek json khaam baashad, bedoone tozih, bedoone comment gozaari, bedoone ```json
+title.en=bishtar az 15 char nabaashad
+title.fa=faghat brand baa model baashad mabaghi raa hazf kon
+
+
+

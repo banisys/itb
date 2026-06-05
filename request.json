@@ -1,0 +1,86 @@
+[
+  {
+    "is_csr": false,
+    "url": "https://www.technolife.ir/product-33618/%DA%AF%D9%88%D8%B4%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%DA%AF-galaxy-s24-ultra-5g-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-512-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA-%D8%B1%D9%85-12-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA---%D9%88%DB%8C%D8%AA%D9%86%D8%A7%D9%85",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+    "timeout": 200,
+    "window_width": 1920,
+    "window_height": 1080,
+    "waited_xpath": "",
+    "script": "const buttons=Array.from(document.querySelectorAll(\"button\")); const targetButton = buttons.find(button =>  button.textContent.includes(\"نمایش بیشتر\"));targetButton.click()",
+    "selectors": {
+      "title": {
+        "en": "h2.yekanbakh-en.text-primary-tint-1::text",
+        "fa": "#pdp_name::text"
+      },
+      "images": {
+        "extra": {
+          "extractor": "",
+          "selector": ".mt-6.w-full.items-center.justify-center img::attr('src')"
+        },
+        "main": {
+          "extractor": "",
+          "selector": ".h-full.w-full.object-contain.object-center.unselectable::attr('src')"
+        }
+      },
+      "attributes": {
+        "extra": {
+          "box": "#product-info",
+          "group": "",
+          "name": "p.text-primary-shade-1::text",
+          "value": "p.font-regular::text"
+        },
+        "main": {
+          "box": ".rounded-md.border.border-solid.border-primary-tint-8",
+          "group": "",
+          "name": "p.whitespace-nowrap::text",
+          "value": "p.line-clamp-5::text"
+        }
+      },
+      "description": ".review_content"
+    }
+  },
+  {
+    "is_csr": false,
+    "url": "https://www.technolife.ir/product-69015/%DA%AF%D9%88%D8%B4%DB%8C-%D9%85%D9%88%D8%A8%D8%A7%DB%8C%D9%84-%D8%B3%D8%A7%D9%85%D8%B3%D9%88%D9%86%DA%AF-galaxy-s25-ultra-5g-%D8%B8%D8%B1%D9%81%DB%8C%D8%AA-256-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA-%D8%B1%D9%85-12-%DA%AF%DB%8C%DA%AF%D8%A7%D8%A8%D8%A7%DB%8C%D8%AA---%D9%88%DB%8C%D8%AA%D9%86%D8%A7%D9%85",
+    "headless": true,
+    "user_agent": "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+    "timeout": 200,
+    "window_width": 1920,
+    "window_height": 1080,
+    "waited_xpath": "",
+    "script": "const buttons=Array.from(document.querySelectorAll(\"button\")); const targetButton = buttons.find(button =>  button.textContent.includes(\"نمایش بیشتر\"));targetButton.click()",
+    "selectors": {
+      "title": {
+        "en": "h2.yekanbakh-en.text-primary-tint-1::text",
+        "fa": "#pdp_name::text"
+      },
+      "images": {
+        "extra": {
+          "extractor": "",
+          "selector": ".mt-6.w-full.items-center.justify-center img::attr('src')"
+        },
+        "main": {
+          "extractor": "",
+          "selector": ".h-full.w-full.object-contain.object-center.unselectable::attr('src')"
+        }
+      },
+      "attributes": {
+        "extra": {
+          "box": "#product-info",
+          "group": "",
+          "name": "p.text-primary-shade-1::text",
+          "value": "p.font-regular::text"
+        },
+        "main": {
+          "box": ".rounded-md.border.border-solid.border-primary-tint-8",
+          "group": "",
+          "name": "p.whitespace-nowrap::text",
+          "value": "p.line-clamp-5::text"
+        }
+      },
+      "description": ".review_content"
+    }
+  }
+]

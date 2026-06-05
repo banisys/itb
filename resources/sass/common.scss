@@ -1,0 +1,520 @@
+button, a {
+    &:visited,
+    &:focus {
+        outline: none;
+    }
+}
+
+.swal2-container {
+    z-index: 9999 !important;
+}
+.itb-swal > .swal2-actions > .swal2-cancel {
+	background-color: #1a73e8 !important;
+}
+
+.ltr {
+    direction: ltr;
+}
+.rtl {
+    direction: rtl;
+}
+
+button {
+    outline: none !important;
+}
+
+.btn-nude {
+    outline: none;
+    border: none;
+    background: none;
+}
+
+.text-primary-2 {
+	color: #1a73e8;
+}
+.btn-primary-2 {
+	background-color: #1a73e8;
+	border-color: #1a73e8;
+	color: #fff !important;
+}
+.bg-primary-2 {
+	background-color: #1a73e8;
+}
+
+.btn-outline-dark-hover {
+    &:hover {
+        color: #343a40;
+        border-color: #343a40;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #343a40 !important;
+        border-color: #343a40 !important;
+    }
+}
+.btn-outline-danger-hover {
+    &:hover {
+        color: #e3342f;
+        border-color: #e3342f;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #e3342f !important;
+        border-color: #e3342f !important;
+    }
+}
+.btn-outline-success-hover {
+    &:hover {
+        color: #38c172;
+        border-color: #38c172;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #38c172 !important;
+        border-color: #38c172 !important;
+    }
+}
+.btn-outline-info-hover {
+    &:hover {
+        color: #1a73e8;
+        border-color: #1a73e8;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #04b5c5 !important;
+        border-color: #04b5c5 !important;
+    }
+}
+.btn-outline-primary-hover {
+    &:hover {
+        color: #00b1ff/*changed-00b1ff*/;
+        border-color: #00b1ff/*changed-00b1ff*/;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #00b1ff/*changed-00b1ff*/ !important;
+        border-color: #00b1ff/*changed-00b1ff*/ !important;
+    }
+}
+.btn-outline-warning-hover {
+    &:hover {
+        color: #ffc107;
+        border-color: #ffc107;
+        background-color: unset;
+    }
+    &:focus,
+    &:active,
+    &.active {
+        box-shadow: none !important;
+        background-color: unset !important;
+    }
+    &.active {
+        color: #ffc107 !important;
+        border-color: #ffc107 !important;
+    }
+}
+
+.badge-outline-dark {
+    color: #343a40;
+    border: 1px solid #343a40;
+    background-color: #fff;
+}
+.badge-outline-success {
+    color: #38c172;
+    border: 1px solid #38c172;
+    background-color: #fff;
+}
+.badge-outline-danger {
+    color: #e3342f;
+    border: 1px solid #e3342f;
+    background-color: #fff;
+}
+.badge-outline-info {
+    color: #04b5c5;
+    border: 1px solid #04b5c5;
+    background-color: #fff;
+}
+.badge-outline-primary {
+    color: #01648f;
+    border: 1px solid #01648f;
+    background-color: #fff;
+}
+.badge-outline-warning {
+    color: #ffc107;
+    border: 1px solid #ffc107;
+    background-color: #fff;
+}
+
+.vertical-align-middle {
+	vertical-align: middle;
+}
+.vertical-align-sub {
+	vertical-align: sub;
+}
+
+.itb-modal-dialog-bottom {
+    display: flex;
+    align-items: flex-end;
+    min-height: calc(100% - 1rem);
+    bottom: 90px;
+}
+
+#walletPaymentModal {
+	.modal-header {
+		padding: 10px;
+
+		h5 {
+			font-size: 14px;
+
+			button {
+				padding: 17px 0 0 0;
+			}
+		}
+	}
+
+	.modal-body {
+		padding: 10px;
+
+		.row button {
+			background-color: #f5f5f5;
+			box-shadow: 0 2px 6px 1px #ccc;
+			border-radius: 5px;
+			height: 30px;
+			width: 100%;
+			padding-top: 0;
+			padding-bottom: 0;
+		}
+
+		> input {
+			height: 35px;
+		}
+
+		> button {
+			margin-top: 6px;
+			width: 100px;
+			border-radius: 5px;
+			font-weight: 500;
+		}
+	}
+}
+
+.pre-mounted {
+	height: 100vh;
+	position: relative;
+
+	.itb-loader {
+		display: block !important;
+		position: absolute;
+		left: 0;
+		right: 0;
+		top: 50px;
+	}
+}
+
+.cropper {
+    width: 800px;
+    height: 600px;
+    margin: 0 auto 10px auto;
+    &.miny {
+      width: 300px;
+      height: 225px;
+    }
+    > img {
+        display: none !important;
+    }
+}
+
+#toast-container.toast-top-center > .toast {
+    width: 95%;
+    max-width: unset;
+    @media (min-width: 576px) {
+        width: 80%;
+    }
+    @media (min-width: 768px) {
+        width: 45%;
+    }
+    @media (min-width: 992px) {
+        width: 35%;
+    }
+
+}
+
+
+.input-group {
+	.input-group-append .itb-checkbox div:first-of-type > label {
+		border-top-right-radius: 0;
+		border-bottom-right-radius: 0;
+	}
+	.input-group-prepend .itb-checkbox div:last-of-type > label {
+		border-top-left-radius: 0;
+		border-bottom-left-radius: 0;
+	}
+	.itb-checkbox > div {
+		height: 100%;
+		label {
+			height: inherit;
+		}
+	}
+}
+.itb-checkbox > div.itb-checkbox-appended {
+	line-height: 0;
+	flex-grow: 0;
+	border-right: 1px solid #fff;
+	label {
+        font-size: 28px;
+        line-height: 1.2;
+        border: 1px solid #dcdcdc;
+        font-weight: 500;
+        @media (min-width: 768px) {
+            font-size: 20px;
+            line-height: 1.7;
+        }
+		background-color: #e3342f;
+		color: #fff;
+        border-radius: 0;
+        border-top-left-radius: 5px;
+        border-bottom-left-radius: 5px;
+		&:hover {
+			background-color: #e3342f;
+		}
+	}
+}
+.itb-radio, .itb-checkbox {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	div {
+		display: inline-block;
+		line-height: 2.2;
+		flex-grow: 1;
+		min-width: calc(100% / 3);
+		label {
+			transition: background-color 0.35s;
+			width: 100%;
+			height: 35px;
+			background-color: #f3f3f3;
+			text-align: center;
+			margin: 0;
+			cursor: pointer;
+            border-top-right-radius: 5px;
+            border-bottom-right-radius: 5px;
+			&:hover {
+				background-color: #eaeaea;
+			}
+		}
+		input[type="radio"],
+		input[type="checkbox"] {
+			display: none;
+			&:checked + label {
+				background-color: #ededed;
+                &.primary {
+                    background-color: #ededed;
+                    color: #424242;
+                }
+			}
+		}
+		input[type="checkbox"] {
+			&:checked + label {
+				background-color: #e3342f;
+				border-color: #e3342f;
+                color: #fff;
+			}
+		}
+	}
+}
+.itb-radio div {
+    max-width: 50%;
+}
+
+.time-interval.input-group,
+.date-interval.input-group {
+	.input-group-prepend,
+	.input-group-append {
+		margin: 0;
+		span {
+			width: 25px;
+			border-top-right-radius: 5px;
+			border-bottom-right-radius: 5px;
+			text-align: center;
+			line-height: 2.5;
+		}
+	}
+    .input-group-prepend span {
+        border-top: 1px solid #ced4da;
+        border-right: 1px solid #ced4da;
+        border-bottom: 1px solid #ced4da;
+        height: 97%;
+    }
+	.input-group-append span {
+		border-radius: 0 !important;
+        border-top: 1px solid #ced4da;
+        border-bottom: 1px solid #ced4da;
+        height: 97%;
+	}
+	> input {
+		text-align: center;
+		border-radius: 0 !important;
+		&:nth-of-type(2) {
+			border-top-left-radius: 5px !important;
+			border-bottom-left-radius: 5px !important;
+		}
+	}
+}
+
+// ITB Loader
+.itb-loader {
+    text-align: center;
+     > div {
+         position: relative;
+         display: inline-block;
+         background-image: url("../images/itbazar-loading2.png");
+         background-repeat: no-repeat;
+         background-size: 100% 100%;
+         width: 90px;
+         height: 34px;
+         &::after {
+             content: '';
+             position: absolute;
+             top: 0;
+             left: 12px;
+             width: 7px;
+             height: 7px;
+             -webkit-animation: itb-loader-anim 1s ease-in infinite;
+             -moz-animation: itb-loader-anim 1s ease-in infinite;
+             animation: itb-loader-anim 1s ease-in infinite;
+             background-image: url("../images/itbazar-dot.png");
+             background-repeat: no-repeat;
+             background-size: contain;
+        }
+    }
+}
+
+@keyframes itb-loader-anim {
+    0% {
+        transform: translateY(8px) scaleY(1) scaleX(1.25);
+    }
+    25%, 75% {
+        transform: translateY(-5px) scaleY(1.2) scaleX(1);
+    }
+    50% {
+        transform: translateY(-10px) scaleY(1) scaleX(1);
+    }
+    100% {
+        transform: translateY(8px) scaleY(0.8) scaleX(0.8);
+    }
+}
+
+//Cropper
+.cropper-point {
+    width: 12px !important;
+    height: 12px !important;
+    opacity: 1 !important;
+    &.point-e {
+        right: -6px !important;
+    }
+    &.point-n {
+        top: -6px !important;
+    }
+    &.point-w {
+        left: -6px !important;
+    }
+    &.point-s {
+        bottom: -6px !important;
+    }
+    &.point-ne {
+        right: -6px !important;
+        top: -6px !important;
+    }
+    &.point-nw {
+        left: -6px !important;
+        top: -6px !important;
+    }
+    &.point-sw {
+        bottom: -6px !important;
+        left: -6px !important;
+    }
+    &.point-se {
+        right: -6px !important;
+        bottom: -6px !important;
+    }
+}
+
+#pay-success-box,
+#pay-danger-box {
+	#circle {
+		i {
+			width: 60px;
+			height: 60px;
+			font-size: 45px;
+			padding: 7px;
+			margin-top: -30px;
+			box-shadow: 0px 3px 6px 1px #ccc;
+		}
+	}
+	#success-message,
+	#danger-message {
+		font-size: 16px;
+	}
+	#success-message-detail,
+	#danger-message-detail {
+		font-size: 16px;
+		color: #555;
+	}
+}
+#redirect-timeout {
+	> a {
+		width: 120px;
+		height: 40px;
+		font-size: 17px;
+		font-weight: 500;
+	}
+}
+
+#thank-you-section {
+	height: 90vh;
+	> .itb-loader {
+		position: absolute;
+		top: 50%;
+		right: 0;
+		left: 0;
+	}
+	> p {
+		position: absolute;
+		top: 57%;
+		right: 0;
+		left: 0;
+		font-weight: 500;
+		color: #555;
+		font-size: 18px;
+	}
+}

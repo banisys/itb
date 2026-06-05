@@ -1,0 +1,43 @@
+#document-uploads-form {
+  background-color: #fff;
+  padding: 30px;
+  box-shadow: 0 0 10px 0 #ccc;
+  border-radius: 5px;
+  h1 {
+    span:nth-of-type(1) {
+      @media (max-width: 576px) {
+        font-size: 14px;
+      }
+    }
+    span:nth-of-type(2) {
+      display: block;
+      font-size: 12px;
+      color: #aaa;
+      margin-right: 25px;
+      margin-top: 5px;
+      @media (max-width: 576px) {
+        font-size: 9px;
+      }
+    }
+  }
+  > div:nth-of-type(1) {
+    min-height: 410px;
+  }
+}
+textarea.document-extra-input {
+  resize: none;
+  height: 60px;
+}
+.document-description {
+  border: 2px solid #e3342f;
+  border-top: none;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+  margin-top: -10px;
+  text-align: justify;
+  padding: 15px;
+}
+.vpd-main input {
+  width: 100%;
+}
+/********************/

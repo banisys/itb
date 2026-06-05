@@ -1,0 +1,98 @@
+{
+    "name": "laravel/laravel",
+    "type": "project",
+    "description": "The Laravel Framework.",
+    "keywords": ["framework", "laravel"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "ext-curl": "*",
+        "ext-dom": "*",
+        "ext-ftp": "*",
+        "ext-json": "*",
+        "ext-libxml": "*",
+        "ext-openssl": "*",
+        "ext-pdo": "*",
+        "ext-simplexml": "*",
+        "ext-xml": "*",
+        "bariew/phpquery": "^1.0",
+        "doctrine/dbal": "^4.2",
+        "elasticsearch/elasticsearch": "^9.1",
+        "elibyy/tcpdf-laravel": "^11.5",
+        "guzzlehttp/guzzle": "^7.10",
+        "hashids/hashids": "^5.0",
+        "hisorange/browser-detect": "^5.0",
+        "http-interop/http-factory-guzzle": "^1.2",
+        "intervention/image": "^3.11",
+        "kalnoy/nestedset": "^6.0",
+        "laravel/framework": "^10.0",
+        "laravel/sanctum": "*",
+        "laravel/tinker": "^2.10",
+        "laravel/ui": "^4.6",
+        "laravelcollective/html": "^6.4",
+        "league/flysystem-ftp": "^3.29",
+        "morilog/jalali": "^3.4",
+        "ohseesoftware/laravel-vite-manifest": "^1.2",
+        "paquettg/php-html-parser": "^2.2",
+        "pbmedia/laravel-ffmpeg": "^8.7",
+        "php-curl-class/php-curl-class": "^12.0",
+        "rodenastyle/stream-parser": "^2.0",
+        "spatie/laravel-activitylog": "^4.10",
+        "spatie/laravel-html": "^3.5",
+        "symfony/dom-crawler": "^6.4",
+        "vinkla/hashids": "^11.0"
+    },
+    "require-dev": {
+        "barryvdh/laravel-debugbar": "*",
+        "fakerphp/faker": "^1.24",
+        "laravel/pint": "^1.20",
+        "laravel/sail": "^1.47",
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^7.12",
+        "phpunit/phpunit": "^10.5",
+        "spatie/laravel-ignition": "^2.9"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/",
+            "Database\\Factories\\": "database/factories/",
+            "Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-assets --ansi --force"
+        ],
+        "post-root-package-install": [
+            "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

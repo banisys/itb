@@ -1,0 +1,18 @@
+/** vm **/
+@media (max-width: 359px) {
+    div.col-none {
+        display: none;
+    }
+
+    div.mobile-top-menu {
+        display: block;
+    }
+
+    .header-logo img {
+        max-width: 120px;
+    }
+
+    .header-logo {
+        text-align: center;
+    }
+}

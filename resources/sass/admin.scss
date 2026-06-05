@@ -1,0 +1,32 @@
+#documentFull {
+	.vpd-main {
+		flex: 1 1 auto;
+		input {
+			width: 100%;
+		}
+	}
+	.vpd-main-input {
+	    height: 40px;
+	}
+}
+
+.custom-control-label.custom-control-label-2 {
+    &::after,
+    &::before {
+        right: -3px !important;
+        top: 27px;
+    }
+}
+#category_assignment .row {
+    ul li .custom-checkbox:not(.custom-checkbox-2) {
+        padding-right: 1.4rem !important;
+        margin-right: 0.85rem !important;
+    }
+    .custom-checkbox-2 {
+        padding: 0 !important;
+        .custom-control-input:checked ~ .custom-control-label::before {
+            border-color: #38c172;  
+            background-color: #38c172;
+        }
+    }
+}

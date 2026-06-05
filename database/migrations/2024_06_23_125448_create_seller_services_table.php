@@ -1,0 +1,35 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('api_seller_services', function (Blueprint $table) {
+            $table->increments('id'); //panel banner ittakhfif slider
+            $table->string('type')->comment('panel, banner, ittakhfif, slider');
+            $table->string('title');
+            $table->string('card_background')->nullable();
+            $table->string('card_border_color')->nullable();
+            $table->string('card_button_color')->nullable();
+            $table->text('options')->nullable();
+            $table->tinyInteger('ordering')->default(0);
+            $table->string('status',1)->default('p'); // p => pending, a => approved, s => suspend
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('api_seller_services');
+    }
+};

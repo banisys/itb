@@ -1,0 +1,1167 @@
+/*@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: bold;
+    src: url('../fonts/eot/IRANSansWeb_Bold.eot');
+    src: url('../fonts/woff2/IRANSansWeb_Bold.woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb_Bold.woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb_Bold.ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb_Bold.eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/eot/IRANSansWeb_Medium.eot');
+    src: url('../fonts/woff2/IRANSansWeb_Medium.woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb_Medium.woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb_Medium.ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb_Medium.eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/eot/IRANSansWeb_Light.eot');
+    src: url('../fonts/woff2/IRANSansWeb_Light.woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb_Light.woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb_Light.ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb_Light.eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: 200;
+    src: url('../fonts/eot/IRANSansWeb_UltraLight.eot');
+    src: url('../fonts/woff2/IRANSansWeb_UltraLight.woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb_UltraLight.woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb_UltraLight.ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb_UltraLight.eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: IRANSans;
+    font-style: normal;
+    font-weight: normal;
+    src: url('../fonts/eot/IRANSansWeb.eot');
+    src: url('../fonts/woff2/IRANSansWeb.woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb.woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb.ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb.eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}*/
+
+/*@font-face {
+    font-family: IRANSansFA;
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/eot/IRANSansWeb(FaNum).eot');
+    src: url('../fonts/woff2/IRANSansWeb(FaNum).woff2') format('woff2'),
+    url('../fonts/woff/IRANSansWeb(FaNum).woff') format('woff'),
+    url('../fonts/ttf/IRANSansWeb(FaNum).ttf') format('truetype'),
+    url('../fonts/eot/IRANSansWeb(FaNum).eot?#iefix') format('embedded-opentype');
+    font-display: swap;
+}*/
+
+
+@font-face {
+    font-family: 'IRANSans';
+    font-display: swap;
+    src: url('../fonts/woff2/IRANSansXV.woff2') format('woff2-variations');
+    src: url('../fonts/woff2/IRANSansXV.woff2') format('woff2') tech('variations');
+    font-weight: 400 700;
+}
+
+@font-face {
+    font-family: "roboto";
+    src: local("Roboto");
+    ascent-override: 93%;
+    descent-override: 24%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: "times";
+    src: local("Times New Roman");
+    ascent-override: 89%;
+    descent-override: 21%;
+    line-gap-override: 4%;
+}
+
+@font-face {
+    font-family: "ubuntu";
+    src: local("Ubuntu");
+    ascent-override: 93%;
+    descent-override: 19%;
+    line-gap-override: 0%;
+}
+
+@font-face {
+    font-family: ITBazar;
+    src: url('../fonts/eot/itbazar.eot');
+    src: url('../fonts/woff2/itbazar.woff2') format('woff2'),
+    url('../fonts/woff/itbazar.woff') format('woff'),
+    url('../fonts/ttf/itbazar.ttf') format('truetype'),
+    url('../fonts/eot/itbazar.eot#iefix') format('embedded-opentype');
+    font-weight: normal;
+    font-style: normal;
+    /*font-display: block;*/
+    /*font-display: swap;*/
+    font-display: block;
+}
+
+body {
+    font-family: 'IRANSans', roboto, times, ubuntu, system-ui;
+    background: #ffffff;
+}
+
+.num-fa {
+    -moz-font-feature-settings: "ss02";
+    -webkit-font-feature-settings: "ss02";
+    font-feature-settings: "ss02";
+}
+
+.it {
+    display: inline-block;
+    font: normal normal normal 14px/1 ITBazar;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.it-flip-horizontal {
+    -ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=0, mirror=1)";
+    -webkit-transform: scale(-1, 1);
+    -ms-transform: scale(-1, 1);
+    transform: scale(-1, 1)
+}
+
+.it-flip-vertical {
+    -ms-filter: "progid:DXImageTransform.Microsoft.BasicImage(rotation=2, mirror=1)";
+    -webkit-transform: scale(1, -1);
+    -ms-transform: scale(1, -1);
+    transform: scale(1, -1)
+}
+
+.it-guaranty-2:before {
+    content: "\e900";
+}
+
+.it-calendar:before {
+    content: "\e901";
+}
+
+.it-cart-2:before {
+    content: "\e902";
+}
+
+.it-sim-card:before {
+    content: "\e903";
+}
+
+.it-description-2:before {
+    content: "\e904";
+}
+
+.it-hashtag-square-o:before {
+    content: "\e905";
+}
+
+.it-history:before {
+    content: "\e906";
+}
+
+.it-horn:before {
+    content: "\e907";
+}
+
+.it-link:before {
+    content: "\e908";
+}
+
+.it-phone-3:before {
+    content: "\e909";
+}
+
+.it-price:before {
+    content: "\e90a";
+}
+
+.it-product-2:before {
+    content: "\e90b";
+}
+
+.it-question-circle-o:before {
+    content: "\e90c";
+}
+
+.it-shield-star:before {
+    content: "\e90d";
+}
+
+.it-star-circle:before {
+    content: "\e90e";
+}
+
+.it-title:before {
+    content: "\e90f";
+}
+
+.it-urgent:before {
+    content: "\e910";
+}
+
+.it-about-us:before {
+    content: "\e911";
+}
+
+.it-advertising:before {
+    content: "\e912";
+}
+
+.it-advertising-unit:before {
+    content: "\e913";
+}
+
+.it-alert:before {
+    content: "\e914";
+}
+
+.it-arrow-down:before {
+    content: "\e915";
+}
+
+.it-arrow-down-fill:before {
+    content: "\e916";
+}
+
+.it-arrow-left:before {
+    content: "\e917";
+}
+
+.it-aumento-de-ventas:before {
+    content: "\e918";
+}
+
+.it-bag:before {
+    content: "\e919";
+}
+
+.it-camera:before {
+    content: "\e91a";
+}
+
+.it-cancel:before, .it-close:before {
+    content: "\e91b";
+}
+
+.it-card:before {
+    content: "\e91c";
+}
+
+.it-cart:before {
+    content: "\e91d";
+}
+
+.it-category:before {
+    content: "\e91e";
+}
+
+.it-cctv:before {
+    content: "\e91f";
+}
+
+.it-compare-prices:before {
+    content: "\e920";
+}
+
+.it-computer:before {
+    content: "\e921";
+}
+
+.it-conciencia:before {
+    content: "\e922";
+}
+
+.it-contact-us:before {
+    content: "\e923";
+}
+
+.it-criticism-unit:before {
+    content: "\e924";
+}
+
+.it-customer-network:before {
+    content: "\e925";
+}
+
+.it-description:before {
+    content: "\e926";
+}
+
+.it-direct-selling:before {
+    content: "\e927";
+}
+
+.it-discount:before {
+    content: "\e928";
+}
+
+.it-uniE929:before {
+    content: "\e929";
+}
+
+.it-check:before, .it-done1:before, .it-uniE92A:before {
+    content: "\e92a";
+}
+
+.it-down:before {
+    content: "\e92b";
+}
+
+.it-electronic:before {
+    content: "\e92c";
+}
+
+.it-email:before {
+    content: "\e92d";
+}
+
+.it-Question-icon-75:before {
+    content: "\e92e";
+}
+
+.it-facebook:before {
+    content: "\e92f";
+}
+
+.it-fax:before {
+    content: "\e930";
+}
+
+.it-gadget:before {
+    content: "\e931";
+}
+
+.it-game-console:before {
+    content: "\e932";
+}
+
+.it-guaranty:before {
+    content: "\e933";
+}
+
+.it-home:before {
+    content: "\e934";
+}
+
+.it-instagram:before {
+    content: "\e935";
+}
+
+.it-laptop:before {
+    content: "\e936";
+}
+
+.it-linkedin:before {
+    content: "\e937";
+}
+
+.it-list:before {
+    content: "\e938";
+}
+
+.it-location:before {
+    content: "\e939";
+}
+
+.it-mobile:before {
+    content: "\e93a";
+}
+
+.it-multimedia:before {
+    content: "\e93b";
+}
+
+.it-network:before {
+    content: "\e93c";
+}
+
+.it-service:before {
+    content: "\e93d";
+}
+
+.it-new-product-unit:before {
+    content: "\e93e";
+}
+
+.it-news:before {
+    content: "\e93f";
+}
+
+.it-notification:before {
+    content: "\e940";
+}
+
+.it-office-mashin:before {
+    content: "\e941";
+}
+
+.it-online-market:before {
+    content: "\e942";
+}
+
+.it-phone:before {
+    content: "\e943";
+}
+
+.it-phone-2:before {
+    content: "\e944";
+}
+
+.it-printer:before {
+    content: "\e945";
+}
+
+.it-print2:before {
+    content: "\e946";
+}
+
+.it-product:before {
+    content: "\e947";
+}
+
+.it-rate:before {
+    content: "\e948";
+}
+
+.it-reply-o:before {
+    content: "\e949";
+}
+
+.it-rules:before {
+    content: "\e94a";
+}
+
+.it-sales-cash:before {
+    content: "\e94b";
+}
+
+.it-sales-end-user:before {
+    content: "\e94c";
+}
+
+.it-sales-government:before {
+    content: "\e94d";
+}
+
+.it-sales-location:before {
+    content: "\e94e";
+}
+
+.it-search:before {
+    content: "\e94f";
+}
+
+.it-server:before {
+    content: "\e950";
+}
+
+.it-share:before {
+    content: "\e951";
+}
+
+.it-software:before {
+    content: "\e952";
+}
+
+.it-specificities:before {
+    content: "\e953";
+}
+
+.it-store:before {
+    content: "\e954";
+}
+
+.it-support-unit:before {
+    content: "\e955";
+}
+
+.it-tablet:before {
+    content: "\e956";
+}
+
+.it-telegram:before {
+    content: "\e957";
+}
+
+.it-time:before {
+    content: "\e958";
+}
+
+.it-twitter:before {
+    content: "\e959";
+}
+
+.it-up:before {
+    content: "\e95a";
+}
+
+.it-user:before {
+    content: "\e95b";
+}
+
+.it-user-feedback:before {
+    content: "\e95c";
+}
+
+.it-user-login:before {
+    content: "\e95d";
+}
+
+.it-account:before {
+    content: "\e95e";
+}
+
+.it-view:before {
+    content: "\e95f";
+}
+
+.it-uniE960:before {
+    content: "\e960";
+}
+
+.it-uniE961:before {
+    content: "\e961";
+}
+
+.it-uniE962:before {
+    content: "\e962";
+}
+
+.it-warranty:before {
+    content: "\e963";
+}
+
+.it-website:before {
+    content: "\e964";
+}
+
+.it-arrow-up:before {
+    content: "\e965";
+}
+
+.it-icon-key:before {
+    content: "\e966";
+}
+
+.it-aparat:before {
+    content: "\e967";
+}
+
+.it-back:before {
+    content: "\e968";
+}
+
+.it-arrow-right:before {
+    content: "\e969";
+}
+
+.it-not-view:before {
+    content: "\e96a";
+}
+
+.it-add_box:before {
+    content: "\e96b";
+}
+
+.it-add_circle_outline:before {
+    content: "\e96c";
+}
+
+.it-add_circle:before {
+    content: "\e96d";
+}
+
+.it-add:before {
+    content: "\e96e";
+}
+
+.it-cancel1:before {
+    content: "\e96f";
+}
+
+.it-check_circle_outline:before {
+    content: "\e970";
+}
+
+.it-check_circle:before {
+    content: "\e971";
+}
+
+.it-clock:before, .it-time-icon:before {
+    content: "\e972";
+}
+
+.it-icon-price-robot:before {
+    content: "\e973";
+}
+
+.it-icon-web-robot:before {
+    content: "\e974";
+}
+
+.it-fingerprint:before {
+    content: "\e975";
+}
+
+.it-publish:before {
+    content: "\e976";
+}
+
+.it-remove_circle_outline:before {
+    content: "\e977";
+}
+
+.it-remove_circle:before {
+    content: "\e978";
+}
+
+.it-remove:before {
+    content: "\e979";
+}
+
+.it-rotate_left:before {
+    content: "\e97a";
+}
+
+.it-rotate_right:before {
+    content: "\e97b";
+}
+
+.it-bitcoin:before {
+    content: "\e97c";
+}
+
+.it-enamad:before {
+    content: "\e97d";
+}
+
+.it-screen-share:before {
+    content: "\e97e";
+}
+
+.it-review:before {
+    content: "\e97f";
+}
+
+.it-trash-bin:before {
+    content: "\e980";
+}
+
+.it-sort:before {
+    content: "\e981";
+}
+
+.it-pencil:before {
+    content: "\e982";
+}
+
+.it-filter:before {
+    content: "\e983";
+}
+
+.it-extend:before {
+    content: "\e984";
+}
+
+.it-new-ad:before {
+    content: "\e985";
+}
+
+.it-my-ads:before {
+    content: "\e986";
+}
+
+.it-time-2:before {
+    content: "\e987";
+}
+
+.it-store-2:before {
+    content: "\e988";
+}
+
+.it-icon-resistor:before {
+    content: "\e989";
+}
+
+.it-liftup:before {
+    content: "\e98a";
+}
+
+.it-speed:before {
+    content: "\e98b";
+}
+
+.it-uniE98C:before {
+    content: "\e98c";
+}
+
+.it-uniE98D:before {
+    content: "\e98d";
+}
+
+.it-zoom-in:before {
+    content: "\e98e";
+}
+
+.it-thumb-up:before {
+    content: "\e98f";
+}
+
+.it-thumb-up-o:before {
+    content: "\e990";
+}
+
+.it-black-white:before {
+    content: "\e991";
+}
+
+.it-bell-o:before {
+    content: "\e992";
+}
+
+.it-compare:before {
+    content: "\e993";
+}
+
+.it-heart:before {
+    content: "\e994";
+}
+
+.it-heart-o:before {
+    content: "\e995";
+}
+
+.it-wifi:before {
+    content: "\e996";
+}
+
+.it-warning:before {
+    content: "\e997";
+}
+
+.it-battery:before {
+    content: "\e998";
+}
+
+.it-diaphragm:before {
+    content: "\e999";
+}
+
+.it-display:before {
+    content: "\e99a";
+}
+
+.it-mobile-ram:before {
+    content: "\e99b";
+}
+
+.it-storage:before {
+    content: "\e99c";
+}
+
+.it-avatar:before {
+    content: "\e99d";
+}
+
+.it-reply:before {
+    content: "\e99e";
+}
+
+.it-cpu:before {
+    content: "\e99f";
+}
+
+.it-tablet-screen-size:before {
+    content: "\e9a0";
+}
+
+.it-dialer-sip:before {
+    content: "\e9a1";
+}
+
+.it-disc:before {
+    content: "\e9a2";
+}
+
+.it-flash-on:before {
+    content: "\e9a3";
+}
+
+.it-frequancy:before {
+    content: "\e9a4";
+}
+
+.it-two-side-paper:before {
+    content: "\e9a5";
+}
+
+.it-volume-up:before {
+    content: "\e9a6";
+}
+
+.it-laptop-screen-size:before {
+    content: "\e9a7";
+}
+
+.it-like-o:before {
+    content: "\e9a8";
+}
+
+.it-verified:before {
+    content: "\e9a9";
+}
+
+.it-circle-up:before {
+    content: "\e9aa";
+}
+
+.it-circle-down:before {
+    content: "\e9ab";
+}
+
+.it-mobile-screen-size:before {
+    content: "\e9ac";
+}
+
+.it-computer-ram:before {
+    content: "\e9ad";
+}
+
+.it-hdd:before {
+    content: "\e9ae";
+}
+
+.it-ssd:before {
+    content: "\e9af";
+}
+
+.it-lan:before {
+    content: "\e9b0";
+}
+
+.it-storage1:before {
+    content: "\e9b1";
+}
+
+.it-download:before {
+    content: "\e9b2";
+}
+
+.it-hdmi:before {
+    content: "\e9b3";
+}
+
+.it-robot:before {
+    content: "\e9b4";
+}
+
+.it-move:before {
+    content: "\e9b5";
+}
+
+.it-merge:before {
+    content: "\e9b6";
+}
+
+.it-microphone:before {
+    content: "\e9b7";
+}
+
+.it-night-vision:before {
+    content: "\e9b8";
+}
+
+.it-noise-canceling:before {
+    content: "\e9b9";
+}
+
+.it-touch:before {
+    content: "\e9ba";
+}
+
+.it-convert:before {
+    content: "\e9bb";
+}
+
+.it-desktop-windows:before {
+    content: "\e9bc";
+}
+
+.it-usb-c:before {
+    content: "\e9bd";
+}
+
+.it-usb:before {
+    content: "\e9be";
+}
+
+.it-sort-icon:before {
+    content: "\e9bf";
+}
+
+.it-list2-icon:before {
+    content: "\e9c0";
+}
+
+.it-card-icon:before {
+    content: "\e9c1";
+}
+
+.it-warning-icon:before {
+    content: "\e9c2";
+}
+
+.it-no-fill-product:before {
+    content: "\e9c3";
+}
+
+.it-no-fill-profile:before {
+    content: "\e9c4";
+}
+
+.it-logout-icon:before, .it-logout-icon1:before {
+    content: "\e9c5";
+}
+
+.it-external-link-outline-icon:before, .it-external-link-outline-icon1:before {
+    content: "\e9c6";
+}
+
+.it-more:before {
+    content: "\e9c7";
+}
+
+.it-compare:before {
+    content: "\e9c8";
+}
+
+.it-violation-icon:before {
+    content: "\e9c9";
+}
+
+.it-product-icon-75:before {
+    content: "\e9ca";
+}
+
+.it-view-icon:before {
+    content: "\e9cb";
+}
+
+.it-upload-icon:before {
+    content: "\e9cc";
+}
+
+.it-trash-icon:before {
+    content: "\e9cd";
+}
+
+.it-update-icon:before {
+    content: "\e9ce";
+}
+
+.it-user-icon:before {
+    content: "\e9cf";
+}
+
+.it-showing-product-icon:before {
+    content: "\e9d0";
+}
+
+.it-shopping-icon:before {
+    content: "\e9d1";
+}
+
+.it-profile-icon:before {
+    content: "\e9d2";
+}
+
+.it-list-icon:before {
+    content: "\e9d3";
+}
+
+.it-category-list:before, .it-menu_black_48dp:before {
+    content: "\e9d4";
+}
+
+.it-message-icon:before {
+    content: "\e9d5";
+}
+
+.it-password-icon:before {
+    content: "\e9d6";
+}
+
+.it-open-mail-icon:before {
+    content: "\e9d7";
+}
+
+.it-power-icon:before {
+    content: "\e9d8";
+}
+
+.it-price2-icon:before {
+    content: "\e9d9";
+}
+
+.it-price-icon:before {
+    content: "\e9da";
+}
+
+.it-edit-icon:before {
+    content: "\e9db";
+}
+
+.it-expire-icon:before {
+    content: "\e9dc";
+}
+
+.it-bot-icon-75:before {
+    content: "\e9dd";
+}
+
+.it-filter-icon:before {
+    content: "\e9de";
+}
+
+.it-upload-docs:before {
+    content: "\e9df";
+}
+
+.it-info-icon:before {
+    content: "\e9e0";
+}
+
+.it-info-outline-icon:before {
+    content: "\e9e1";
+}
+
+.it-link-icon:before {
+    content: "\e9e2";
+}
+
+.it-back-circle2-icon:before {
+    content: "\e9e3";
+}
+
+.it-diagram:before {
+    content: "\e9e4";
+}
+
+.it-low-battery-icon:before {
+    content: "\e9e5";
+}
+
+.it-bookmark:before {
+    content: "\e9e7";
+}
+
+.it-share:before {
+    content: "\e9e8";
+}
+
+.it-flag:before {
+    content: "\e9e9";
+}
+
+.it-flag-filled:before {
+    content: "\e9ea";
+}
+
+.it-bookmark-filled:before {
+    content: "\e9eb";
+}
+
+.it-compare-products:before {
+    content: "\e9e6";
+}
+
+.it-send:before {
+    content: "\e9ec";
+    color: #1a73e8;
+}
+
+.it-support:before {
+    content: "\e9e7";
+}
+
+.it-rate-o:before {
+    content: "\e948";
+}
+
+
+.it-rate-o:before {
+    content: "\e948";
+}
+
+.it-user-unfilled:before {
+    content: "\e9ee";
+}
+.it-money-icon:before {
+    content: "\e9ef";
+}
+
+.it-money:before {
+    content: "\e9ef";
+}
+.it-creditcard:before {
+    content: "\e9f0";
+}
+.it-copy:before {
+    content: "\e9f1";
+}
+.it-bank:before {
+    content: "\e9f2";
+}
+
+.loader {
+    border: 5px solid #f3f3f3;
+    border-radius: 50%;
+    border-top: 5px solid #3498db;
+    width: 20px;
+    height: 20px;
+    -webkit-animation: spin 1s linear infinite;
+    /* Safari */
+    animation: spin 0.5s linear infinite;
+}
+
+/* Safari */
+@-webkit-keyframes spin {
+    0% {
+        -webkit-transform: rotate(0deg);
+    }
+
+    100% {
+        -webkit-transform: rotate(360deg);
+    }
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
